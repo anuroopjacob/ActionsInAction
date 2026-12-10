@@ -7,7 +7,7 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        os_version: [macos-latest, ubuntu-latest]
+        os_version: [macos-15-intel, ubuntu-latest]
         node_version: [12, 13, 14]
 
     name: My matrix job
